@@ -1,0 +1,6 @@
+{
+  "name": "NexaCore IT Solutions",
+  "description": "Enterprise-grade managed IT solutions, cybersecurity, and cloud services for SMEs and enterprises in the Philippines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
